@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8a5cff"/>
+      <stop offset="1" stop-color="#3f6dff"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6c3ff5"/>
+      <stop offset="1" stop-color="#2f5cf0"/>
+    </linearGradient>
+    <linearGradient id="bag" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e4e2ff"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="0.45" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- фон с мягким бликом -->
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bg)"/>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#gloss)"/>
+
+  <!-- ручка сумки -->
+  <path d="M206 236 V178 a50 50 0 0 1 100 0 V236" fill="none" stroke="#ffffff"
+        stroke-width="26" stroke-linecap="round"/>
+
+  <!-- тень и корпус сумки (расширяется книзу) -->
+  <path transform="translate(0 14)" fill="#1d1670" opacity="0.28"
+        d="M158 200 H354 Q378 200 381 224 L398 392 Q401 424 368 424 H144 Q111 424 114 392 L131 224 Q134 200 158 200 Z"/>
+  <path fill="url(#bag)"
+        d="M158 200 H354 Q378 200 381 224 L398 392 Q401 424 368 424 H144 Q111 424 114 392 L131 224 Q134 200 158 200 Z"/>
+
+  <!-- заклёпки ручки -->
+  <circle cx="206" cy="236" r="10" fill="url(#ink)"/>
+  <circle cx="306" cy="236" r="10" fill="url(#ink)"/>
+
+  <!-- буква N -->
+  <polygon fill="url(#ink)"
+           points="198,394 198,272 234,272 278,336 278,272 314,272 314,394 278,394 234,330 234,394"/>
+</svg>

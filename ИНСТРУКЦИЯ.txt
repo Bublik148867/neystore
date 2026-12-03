@@ -1,0 +1,18 @@
+NeyStore — как установить
+
+1. Открой терминал, вставь и нажми Enter:
+
+   curl -fsSL https://github.com/Bublik148867/neystore/releases/latest/download/install.sh | bash
+
+2. Если спросит пароль — введи пароль от компьютера
+   (буквы не видны, это нормально) и нажми Enter.
+
+3. Подожди пару минут — откроется магазин.
+
+Потом NeyStore запускается значком в меню или на рабочем столе.
+Обновления магазин предложит сам.
+
+
+Если написало «curl: команда не найдена» — вставь вместо этого:
+
+   wget -qO- https://github.com/Bublik148867/neystore/releases/latest/download/install.sh | bash

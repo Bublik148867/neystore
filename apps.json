@@ -1,0 +1,96 @@
+{
+  "apps": [
+    {
+      "name": "Discord",
+      "description": "Голосовой и текстовый чат для игроков и сообществ.",
+      "category": "Общение",
+      "flatpak_id": "com.discordapp.Discord"
+    },
+    {
+      "name": "Telegram",
+      "description": "Быстрый мессенджер с облачной синхронизацией.",
+      "category": "Общение",
+      "flatpak_id": "org.telegram.desktop"
+    },
+    {
+      "name": "Firefox",
+      "description": "Свободный браузер от Mozilla.",
+      "category": "Интернет",
+      "flatpak_id": "org.mozilla.firefox"
+    },
+    {
+      "name": "Steam",
+      "description": "Магазин и лаунчер игр от Valve.",
+      "category": "Игры",
+      "flatpak_id": "com.valvesoftware.Steam"
+    },
+    {
+      "name": "Sober",
+      "description": "Запуск Roblox на Linux.",
+      "category": "Игры",
+      "flatpak_id": "org.vinegarhq.Sober"
+    },
+    {
+      "name": "Masterstrap",
+      "description": "Лаунчер Roblox в стиле Bloxstrap: FPS, FastFlags, моды.",
+      "category": "Игры",
+      "type": "script",
+      "install": "curl -fsSL https://dl.masterstrap.org/linux/install.sh | bash",
+      "uninstall": "curl -fsSL https://dl.masterstrap.org/linux/install.sh | bash -s -- --uninstall",
+      "check": "test -x ~/.local/bin/masterstrap",
+      "desktop": "~/.local/share/applications/masterstrap.desktop",
+      "requires": ["org.vinegarhq.Sober"]
+    },
+    {
+      "name": "Vinegar",
+      "description": "Запуск Roblox Studio на Linux.",
+      "category": "Игры",
+      "flatpak_id": "org.vinegarhq.Vinegar"
+    },
+    {
+      "name": "Spotify",
+      "description": "Стриминг музыки и подкастов.",
+      "category": "Мультимедиа",
+      "flatpak_id": "com.spotify.Client"
+    },
+    {
+      "name": "VLC",
+      "description": "Плеер, который открывает почти любые видео и аудио.",
+      "category": "Мультимедиа",
+      "flatpak_id": "org.videolan.VLC"
+    },
+    {
+      "name": "OBS Studio",
+      "description": "Запись экрана и стриминг.",
+      "category": "Мультимедиа",
+      "flatpak_id": "com.obsproject.Studio"
+    },
+    {
+      "name": "Claude Code",
+      "description": "ИИ-помощник для программирования в терминале.",
+      "category": "Разработка",
+      "type": "script",
+      "install": "curl -fsSL https://claude.ai/install.sh | bash",
+      "uninstall": "rm -f ~/.local/bin/claude && rm -rf ~/.local/share/claude",
+      "check": "test -e ~/.local/bin/claude"
+    },
+    {
+      "name": "VS Code",
+      "description": "Редактор кода от Microsoft с расширениями.",
+      "category": "Разработка",
+      "flatpak_id": "com.visualstudio.code"
+    },
+    {
+      "name": "LibreOffice",
+      "description": "Офисный пакет: тексты, таблицы, презентации.",
+      "category": "Офис",
+      "flatpak_id": "org.libreoffice.LibreOffice"
+    },
+    {
+      "name": "GIMP",
+      "description": "Редактор растровой графики.",
+      "category": "Графика",
+      "flatpak_id": "org.gimp.GIMP"
+    }
+  ]
+}
